@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.tmp
+latest_briefing.json
+comment_cache.json
+graphic_search_cache.json
+latest_email_draft.json
+img_cache/
+.venv/
